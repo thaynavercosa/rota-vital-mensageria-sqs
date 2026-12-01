@@ -1,0 +1,8 @@
+
+services:
+  elasticmq:
+    image: softwaremill/elasticmq-native
+    container_name: elasticmq-mensageria
+    ports:
+      - "9324:9324"
+    restart: unless-stopped
